@@ -1,0 +1,41 @@
+# ---- 扫描结果和一切由照片派生的文件 ----
+# 含文件名、目标、拍摄日期、观测者信息：不属于程序本身，不随仓库发布
+headers*.csv
+scan_results*.csv
+scan_extra.csv
+*.xlsx
+review/
+probe/
+
+# ---- 查看器在程序旁边写的文件 ----
+viewer_settings.json
+deleted_log.txt
+selftest_report.txt
+viewer_error.log
+.autofilter-write-test
+
+# ---- 打包输出 ----
+dist/
+build/
+*.spec
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+_buildenv/
+
+# ---- 测试留下的东西 ----
+_selftest/tmp*/
+_selftest/appdir*/
+_selftest/*.png
+_selftest/test_deleted_log.txt
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.tmp
